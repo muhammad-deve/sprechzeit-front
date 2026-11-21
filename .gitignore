@@ -1,0 +1,12 @@
+# secrets
+.env
+
+node_modules/
+test-results/
+
+# generated test audio (node tests/make-fixtures.mjs)
+tests/fixtures/*.wav
+tests/fixtures/*.pcm
+
+# one-off batch of strings sent for translation
+src/locales/content-source-new.json

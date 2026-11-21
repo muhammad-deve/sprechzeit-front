@@ -1,0 +1,570 @@
+[
+ {
+  "en": "warm, patient",
+  "de": "warm, geduldig"
+ },
+ {
+  "en": "calm, clear",
+  "de": "ruhig, deutlich"
+ },
+ {
+  "en": "firm, precise",
+  "de": "bestimmt, genau"
+ },
+ {
+  "en": "upbeat, quick",
+  "de": "munter, flott"
+ },
+ {
+  "en": "light, relaxed",
+  "de": "leicht, locker"
+ },
+ {
+  "en": "firm, confident",
+  "de": "fest, selbstsicher"
+ },
+ {
+  "en": "smooth, low",
+  "de": "weich, tief"
+ },
+ {
+  "en": "young, bright",
+  "de": "jung, hell"
+ },
+ {
+  "en": "gentle, unhurried",
+  "de": "sanft, gemächlich"
+ },
+ {
+  "en": "soft, calm",
+  "de": "weich, ruhig"
+ },
+ {
+  "en": "clear, steady",
+  "de": "klar, gleichmäßig"
+ },
+ {
+  "en": "bright, lively",
+  "de": "hell, lebhaft"
+ },
+ {
+  "en": "fast, energetic",
+  "de": "schnell, energisch"
+ },
+ {
+  "en": "mature, warm",
+  "de": "reif, warm"
+ },
+ {
+  "en": "measured, knowledgeable",
+  "de": "bedacht, kundig"
+ },
+ {
+  "en": "upbeat, cheerful",
+  "de": "fröhlich, munter"
+ },
+ {
+  "en": "casual, laid-back",
+  "de": "lässig, entspannt"
+ },
+ {
+  "en": "firm, assured",
+  "de": "fest, sicher"
+ },
+ {
+  "en": "Your last weekend",
+  "de": "Dein letztes Wochenende"
+ },
+ {
+  "en": "Food and cooking",
+  "de": "Essen und Kochen"
+ },
+ {
+  "en": "Where you live",
+  "de": "Wo du wohnst"
+ },
+ {
+  "en": "Work or studies",
+  "de": "Arbeit oder Studium"
+ },
+ {
+  "en": "Travel",
+  "de": "Reisen"
+ },
+ {
+  "en": "Life in Germany",
+  "de": "Leben in Deutschland"
+ },
+ {
+  "en": "Hobbies",
+  "de": "Hobbys und Freizeit"
+ },
+ {
+  "en": "Plans for the year",
+  "de": "Pläne für dieses Jahr"
+ },
+ {
+  "en": "Films and series",
+  "de": "Filme und Serien"
+ },
+ {
+  "en": "Technology in daily life",
+  "de": "Technik im Alltag"
+ },
+ {
+  "en": "At the bakery",
+  "de": "In der Bäckerei"
+ },
+ {
+  "en": "Buy bread for breakfast for three people and one piece of cake. Ask what is fresh today and pay.",
+  "de": "Kauf Brötchen für ein Frühstück zu dritt und ein Stück Kuchen. Frag, was heute frisch ist, und bezahle."
+ },
+ {
+  "en": "Doctor's appointment",
+  "de": "Arzttermin"
+ },
+ {
+  "en": "Call the practice: you have had a sore throat and fever for two days. Get an appointment that fits your schedule.",
+  "de": "Ruf in der Praxis an: Du hast seit zwei Tagen Halsschmerzen und Fieber. Mach einen Termin, der in deinen Kalender passt."
+ },
+ {
+  "en": "Flat viewing",
+  "de": "Wohnungsbesichtigung"
+ },
+ {
+  "en": "You are viewing a two-room flat. Ask about the rent, extra costs, the deposit and when you could move in. Say why you would be a good tenant.",
+  "de": "Du besichtigst eine Zweizimmerwohnung. Frag nach Miete, Nebenkosten, Kaution und Einzugstermin. Erklär, warum du eine gute Mieterin oder ein guter Mieter wärst."
+ },
+ {
+  "en": "Job interview",
+  "de": "Bewerbungsgespräch"
+ },
+ {
+  "en": "Interview for a job you would like. Introduce yourself, talk about your experience and strengths, and ask one question about the job.",
+  "de": "Du hast ein Vorstellungsgespräch für eine Stelle, die dich interessiert. Stell dich vor, sprich über Erfahrung und Stärken und stell eine Frage zur Stelle."
+ },
+ {
+  "en": "Registration office",
+  "de": "Bürgeramt"
+ },
+ {
+  "en": "You have moved and must register your new address (Anmeldung). Find out which documents you need and complete the appointment.",
+  "de": "Du bist umgezogen und musst deine neue Adresse anmelden. Finde heraus, welche Unterlagen du brauchst, und erledige den Termin."
+ },
+ {
+  "en": "Restaurant",
+  "de": "Im Restaurant"
+ },
+ {
+  "en": "Order a starter, a main course and a drink. Ask for a recommendation, mention one food preference and pay at the end.",
+  "de": "Bestell eine Vorspeise, ein Hauptgericht und ein Getränk. Frag nach einer Empfehlung, nenne einen Essenswunsch und bezahle am Ende."
+ },
+ {
+  "en": "Interview for a job you would like. Introduce yourself, describe your experience and strengths, and ask one question about the role.",
+  "de": "Du hast ein Vorstellungsgespräch auf Englisch. Stell dich vor, beschreib Erfahrung und Stärken und stell eine Frage zur Stelle."
+ },
+ {
+  "en": "Order a starter, a main and a drink. Ask for a recommendation, mention an allergy or preference, and ask for the bill.",
+  "de": "Bestell eine Vorspeise, ein Hauptgericht und ein Getränk. Frag nach einer Empfehlung, nenne eine Allergie oder Vorliebe und frag nach der Rechnung."
+ },
+ {
+  "en": "At the doctor's",
+  "de": "Beim Arzt"
+ },
+ {
+  "en": "Explain to the doctor that you have had headaches and trouble sleeping for a week. Answer their questions and ask what you should do.",
+  "de": "Erklär dem Arzt, dass du seit einer Woche Kopfschmerzen hast und schlecht schläfst. Beantworte die Fragen und frag, was du tun sollst."
+ },
+ {
+  "en": "Travel trouble",
+  "de": "Reiseprobleme"
+ },
+ {
+  "en": "Your connecting flight was cancelled. At the airline desk, find out your options and get rebooked onto a flight that works for you.",
+  "de": "Dein Anschlussflug wurde gestrichen. Kläre am Schalter deine Möglichkeiten und lass dich auf einen passenden Flug umbuchen."
+ },
+ {
+  "en": "Small talk",
+  "de": "Smalltalk"
+ },
+ {
+  "en": "You meet a new colleague in the office kitchen. Keep the conversation going for a few minutes and find two things you have in common.",
+  "de": "Du triffst eine neue Kollegin in der Büroküche. Halte das Gespräch ein paar Minuten am Laufen und finde zwei Gemeinsamkeiten."
+ },
+ {
+  "en": "Goethe-Zertifikat B1 · Speaking",
+  "de": "Goethe-Zertifikat B1 · Sprechen"
+ },
+ {
+  "en": "Part 1 · Planning something together",
+  "de": "Teil 1 · Gemeinsam etwas planen"
+ },
+ {
+  "en": "Part 2 · Preparation",
+  "de": "Teil 2 · Vorbereitung"
+ },
+ {
+  "en": "Part 2 · Presentation",
+  "de": "Teil 2 · Präsentation"
+ },
+ {
+  "en": "Part 3 · Discussing the presentation",
+  "de": "Teil 3 · Über die Präsentation sprechen"
+ },
+ {
+  "en": "Goethe-Zertifikat B2 · Speaking",
+  "de": "Goethe-Zertifikat B2 · Sprechen"
+ },
+ {
+  "en": "Part 1 · Preparation",
+  "de": "Teil 1 · Vorbereitung"
+ },
+ {
+  "en": "Part 1 · Giving a talk",
+  "de": "Teil 1 · Vortrag halten"
+ },
+ {
+  "en": "Part 1 · Questions",
+  "de": "Teil 1 · Rückfragen"
+ },
+ {
+  "en": "Part 2 · Discussion",
+  "de": "Teil 2 · Diskussion"
+ },
+ {
+  "en": "IELTS Academic · Speaking",
+  "de": "IELTS Academic · Sprechen"
+ },
+ {
+  "en": "For university study. Topics lean towards education, learning and ideas.",
+  "de": "Für das Studium. Themen rund um Bildung, Lernen und Ideen."
+ },
+ {
+  "en": "IELTS General Training · Speaking",
+  "de": "IELTS General Training · Sprechen"
+ },
+ {
+  "en": "For work and migration. Topics lean towards everyday life, work and travel.",
+  "de": "Für Arbeit und Migration. Themen rund um Alltag, Beruf und Reisen."
+ },
+ {
+  "en": "Part 1 · Introduction and interview",
+  "de": "Teil 1 · Einführung und Interview"
+ },
+ {
+  "en": "Part 2 · Long turn",
+  "de": "Teil 2 · Langer Redebeitrag"
+ },
+ {
+  "en": "Part 3 · Discussion",
+  "de": "Teil 3 · Diskussion"
+ },
+ {
+  "en": "light, friendly",
+  "de": "leicht, freundlich"
+ },
+ {
+  "en": "easygoing, warm",
+  "de": "entspannt, warm"
+ },
+ {
+  "en": "Life in Spanish-speaking countries",
+  "de": "Leben in spanischsprachigen Ländern"
+ },
+ {
+  "en": "Holidays and traditions",
+  "de": "Feste und Traditionen"
+ },
+ {
+  "en": "Music, films and series",
+  "de": "Musik, Filme und Serien"
+ },
+ {
+  "en": "At a tapas bar",
+  "de": "In der Tapas-Bar"
+ },
+ {
+  "en": "Order tapas for two people and two drinks. Ask what the waiter recommends, mention one thing you cannot eat and ask for the bill.",
+  "de": "Bestell Tapas für zwei Personen und zwei Getränke. Frag, was der Kellner empfiehlt, sag, was du nicht essen kannst, und bitte um die Rechnung."
+ },
+ {
+  "en": "At the pharmacy",
+  "de": "In der Apotheke"
+ },
+ {
+  "en": "You have had a cough and a sore throat for three days. Explain your symptoms, ask what helps and how to take it, and pay.",
+  "de": "Du hast seit drei Tagen Husten und Halsschmerzen. Beschreib deine Symptome, frag, was hilft und wie man es nimmt, und bezahle."
+ },
+ {
+  "en": "Renting a flat",
+  "de": "Wohnung mieten"
+ },
+ {
+  "en": "You are viewing a flat. Ask about the rent, the bills, the deposit and the neighbourhood, and say why you would be a good tenant.",
+  "de": "Du besichtigst eine Wohnung. Frag nach Miete, Nebenkosten, Kaution und Viertel und erklär, warum du ein guter Mieter wärst."
+ },
+ {
+  "en": "Train ticket at the station",
+  "de": "Fahrkarte am Bahnhof"
+ },
+ {
+  "en": "At Madrid Atocha station, buy a ticket to Seville for tomorrow. Compare the options, choose one and ask where and when to board.",
+  "de": "Kauf am Bahnhof Madrid Atocha eine Fahrkarte nach Sevilla für morgen. Vergleiche die Möglichkeiten, entscheide dich und frag, wo und wann du einsteigst."
+ },
+ {
+  "en": "DELE B1 · Speaking",
+  "de": "DELE B1 · Sprechen"
+ },
+ {
+  "en": "Prueba 4 of the DELE. Photos are replaced by written scenes.",
+  "de": "Prueba 4 des DELE. Fotos sind durch geschriebene Szenen ersetzt."
+ },
+ {
+  "en": "Task 1 · Preparation",
+  "de": "Aufgabe 1 · Vorbereitung"
+ },
+ {
+  "en": "Task 1 · Presenting a topic",
+  "de": "Aufgabe 1 · Ein Thema präsentieren"
+ },
+ {
+  "en": "Task 2 · Conversation about the presentation",
+  "de": "Aufgabe 2 · Gespräch über die Präsentation"
+ },
+ {
+  "en": "Task 3 · Describing a scene",
+  "de": "Aufgabe 3 · Eine Szene beschreiben"
+ },
+ {
+  "en": "Task 4 · Simulated situation",
+  "de": "Aufgabe 4 · Simulierte Situation"
+ },
+ {
+  "en": "DELE B2 · Speaking",
+  "de": "DELE B2 · Sprechen"
+ },
+ {
+  "en": "Task 1 · Assessing proposals",
+  "de": "Aufgabe 1 · Vorschläge bewerten"
+ },
+ {
+  "en": "Task 1 · Discussion",
+  "de": "Aufgabe 1 · Diskussion"
+ },
+ {
+  "en": "Task 2 · Imagined situation",
+  "de": "Aufgabe 2 · Vorgestellte Situation"
+ },
+ {
+  "en": "Task 3 · Discussing survey results",
+  "de": "Aufgabe 3 · Umfrageergebnisse besprechen"
+ },
+ {
+  "en": "smooth, friendly",
+  "de": "weich, freundlich"
+ },
+ {
+  "en": "even, composed",
+  "de": "gleichmäßig, gelassen"
+ },
+ {
+  "en": "friendly, open",
+  "de": "freundlich, offen"
+ },
+ {
+  "en": "clear, lively",
+  "de": "klar, lebhaft"
+ },
+ {
+  "en": "Life in Russia",
+  "de": "Leben in Russland"
+ },
+ {
+  "en": "Books, films and music",
+  "de": "Bücher, Filme und Musik"
+ },
+ {
+  "en": "At a café",
+  "de": "Im Café"
+ },
+ {
+  "en": "Order a main dish and a drink for lunch. Ask what the waiter recommends, ask about one dish's ingredients and pay at the end.",
+  "de": "Bestell zum Mittagessen ein Hauptgericht und ein Getränk. Frag, was der Kellner empfiehlt, frag nach den Zutaten eines Gerichts und bezahle am Ende."
+ },
+ {
+  "en": "You have a sore throat and a runny nose. Explain your symptoms to the pharmacist, ask what helps and how to take it, and pay.",
+  "de": "Du hast Halsschmerzen und Schnupfen. Beschreib der Apothekerin deine Symptome, frag, was hilft und wie man es nimmt, und bezahle."
+ },
+ {
+  "en": "You are viewing a one-room flat. Ask about the rent, utilities, the deposit and the neighbourhood, and agree on when you could move in.",
+  "de": "Du besichtigst eine Einzimmerwohnung. Frag nach Miete, Nebenkosten, Kaution und Umgebung und vereinbare, wann du einziehen könntest."
+ },
+ {
+  "en": "At Leningradsky station in Moscow, buy a ticket to St Petersburg for tomorrow. Compare the options, choose one and ask where and when to board.",
+  "de": "Kauf am Leningrader Bahnhof in Moskau eine Fahrkarte nach Sankt Petersburg für morgen. Vergleiche die Möglichkeiten, entscheide dich und frag, wo und wann du einsteigst."
+ },
+ {
+  "en": "ТРКИ-1 (TORFL-1) · Speaking",
+  "de": "ТРКИ-1 (TORFL-1) · Sprechen"
+ },
+ {
+  "en": "Russian state test, level B1. Shorter preparation times than the real exam.",
+  "de": "Russische Staatsprüfung, Niveau B1. Kürzere Vorbereitungszeiten als in der echten Prüfung."
+ },
+ {
+  "en": "Part 1 · Responding to remarks",
+  "de": "Teil 1 · Auf Äußerungen reagieren"
+ },
+ {
+  "en": "Part 2 · Starting a dialogue",
+  "de": "Teil 2 · Ein Gespräch beginnen"
+ },
+ {
+  "en": "Part 3 · Reading the text",
+  "de": "Teil 3 · Text lesen"
+ },
+ {
+  "en": "Part 3 · Retelling the text",
+  "de": "Teil 3 · Text nacherzählen"
+ },
+ {
+  "en": "Part 4 · Preparation",
+  "de": "Teil 4 · Vorbereitung"
+ },
+ {
+  "en": "Part 4 · Talking about a topic",
+  "de": "Teil 4 · Über ein Thema sprechen"
+ },
+ {
+  "en": "ТРКИ-2 (TORFL-2) · Speaking",
+  "de": "ТРКИ-2 (TORFL-2) · Sprechen"
+ },
+ {
+  "en": "Russian state test, level B2. The video task is a written film scene.",
+  "de": "Russische Staatsprüfung, Niveau B2. Die Videoaufgabe ist als geschriebene Filmszene gestellt."
+ },
+ {
+  "en": "Part 2 · Starting a dialogue about a film",
+  "de": "Teil 2 · Ein Gespräch über einen Film beginnen"
+ },
+ {
+  "en": "Part 3 · Summarising the text",
+  "de": "Teil 3 · Text zusammenfassen"
+ },
+ {
+  "en": "Part 5 · Discussion",
+  "de": "Teil 5 · Diskussion"
+ },
+ {
+  "en": "warm, easy-going",
+  "de": "warm, unkompliziert"
+ },
+ {
+  "en": "even, mature",
+  "de": "ausgeglichen, reif"
+ },
+ {
+  "en": "bright, cheerful",
+  "de": "hell, fröhlich"
+ },
+ {
+  "en": "relaxed, friendly",
+  "de": "entspannt, freundlich"
+ },
+ {
+  "en": "soft, gentle",
+  "de": "weich, sanft"
+ },
+ {
+  "en": "Chinese food",
+  "de": "Chinesisches Essen"
+ },
+ {
+  "en": "Cities in China",
+  "de": "Städte in China"
+ },
+ {
+  "en": "Chinese festivals",
+  "de": "Chinesische Feste"
+ },
+ {
+  "en": "Phones and apps in China",
+  "de": "Handy und Apps in China"
+ },
+ {
+  "en": "Learning Chinese",
+  "de": "Chinesisch lernen"
+ },
+ {
+  "en": "At a Sichuan restaurant",
+  "de": "Im Sichuan-Restaurant"
+ },
+ {
+  "en": "Order two dishes, rice and drinks for two people. Ask how spicy a dish is, ask for one dish to be made milder, and pay at the end.",
+  "de": "Bestell für zwei Personen zwei Gerichte, Reis und Getränke. Frag, wie scharf ein Gericht ist, bitte darum, eines milder zu machen, und bezahle am Ende."
+ },
+ {
+  "en": "Buying a train ticket",
+  "de": "Zugticket kaufen"
+ },
+ {
+  "en": "At the ticket window of Beijing South station, buy a high-speed train ticket to Shanghai for tomorrow morning. Ask about times, seat classes and prices, and choose a seat.",
+  "de": "Kauf am Schalter des Bahnhofs Peking-Süd eine Schnellzugfahrkarte nach Shanghai für morgen früh. Frag nach Abfahrtszeiten, Klassen und Preisen und wähle einen Platz."
+ },
+ {
+  "en": "You have had a cold for two days: sore throat, blocked nose and a slight fever. Describe your symptoms, ask what you can take and how often, and pay.",
+  "de": "Du bist seit zwei Tagen erkältet: Halsschmerzen, verstopfte Nase und leichtes Fieber. Beschreib deine Beschwerden, frag, was du nehmen kannst und wie oft, und bezahle."
+ },
+ {
+  "en": "An agent shows you a one-bedroom flat in Shanghai. Ask about the rent, the deposit and payment terms, the agency fee and transport, and try to get a better price.",
+  "de": "Ein Makler zeigt dir eine Einzimmerwohnung in Shanghai. Frag nach Miete, Kaution und Zahlungsweise, Maklergebühr und Verkehrsanbindung und versuch, einen besseren Preis zu bekommen."
+ },
+ {
+  "en": "Bargaining at a market",
+  "de": "Feilschen auf dem Markt"
+ },
+ {
+  "en": "At a clothes and souvenir market, buy a silk scarf and a T-shirt. Ask the prices, bargain for a better deal and decide whether to buy.",
+  "de": "Kauf auf einem Kleider- und Souvenirmarkt einen Seidenschal und ein T-Shirt. Frag nach den Preisen, handle einen besseren Preis aus und entscheide, ob du kaufst."
+ },
+ {
+  "en": "HSKK Intermediate · Speaking",
+  "de": "HSKK Mittelstufe · Sprechen"
+ },
+ {
+  "en": "HSKK 中级 (about HSK 3–4). The photo task uses written scenes; preparation is shortened.",
+  "de": "HSKK 中级 (etwa HSK 3–4). Statt Fotos gibt es kurze Szenenbeschreibungen; die Vorbereitung ist verkürzt."
+ },
+ {
+  "en": "Part 1 · Listen and repeat",
+  "de": "Teil 1 · Hören und nachsprechen"
+ },
+ {
+  "en": "Part 2 · Describe the picture",
+  "de": "Teil 2 · Bild beschreiben"
+ },
+ {
+  "en": "Part 3 · Preparation",
+  "de": "Teil 3 · Vorbereitung"
+ },
+ {
+  "en": "Part 3 · Answer questions",
+  "de": "Teil 3 · Fragen beantworten"
+ },
+ {
+  "en": "HSKK Advanced · Speaking",
+  "de": "HSKK Oberstufe · Sprechen"
+ },
+ {
+  "en": "HSKK 高级 (about HSK 5–6). Preparation time is shortened.",
+  "de": "HSKK 高级 (etwa HSK 5–6). Die Vorbereitungszeit ist verkürzt."
+ },
+ {
+  "en": "Part 1 · Listen and retell",
+  "de": "Teil 1 · Hören und nacherzählen"
+ },
+ {
+  "en": "Part 2 · Read aloud",
+  "de": "Teil 2 · Vorlesen"
+ }
+]
