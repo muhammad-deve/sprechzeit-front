@@ -469,7 +469,9 @@ body.is-live .site-header {
 .orb-button:focus-visible {
   outline: none;
 }
-.orb-button:focus-visible .hero-orb {
+/* Only while navigating with Tab (see main.ts): after a tap the orb keeps the
+   focus, and any key press (such as volume up) makes it :focus-visible. */
+:root[data-tabbing] .orb-button:focus-visible .hero-orb {
   border-radius: 50%;
   outline: 3px solid var(--rose);
   outline-offset: -12%;
@@ -491,7 +493,7 @@ body.is-live .site-header {
   transition: opacity 0.2s, transform 0.2s;
 }
 .orb-button:hover .hero-tap,
-.orb-button:focus-visible .hero-tap {
+:root[data-tabbing] .orb-button:focus-visible .hero-tap {
   opacity: 1;
   transform: none;
 }
@@ -1125,16 +1127,16 @@ body.is-live {
   height: 100vh;
   height: 100dvh;
   display: grid;
-  grid-template-rows: auto auto minmax(0, 1fr) auto;
-  grid-template-areas: "bar" "stage" "chat" "controls";
+  grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+  grid-template-areas: "bar" "toast" "stage" "chat" "controls";
   background: radial-gradient(120% 70% at 30% 20%, #3b2856 0%, var(--plum) 60%);
   color: var(--on-plum);
 }
 @media (min-width: 64rem) {
   .live {
     grid-template-columns: minmax(360px, 5fr) 7fr;
-    grid-template-rows: auto minmax(0, 1fr) auto;
-    grid-template-areas: "bar bar" "stage chat" "controls chat";
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    grid-template-areas: "bar bar" "toast chat" "stage chat" "controls chat";
   }
 }
 .live-bar {
@@ -1419,6 +1421,9 @@ body.is-live {
   color: var(--on-plum-muted);
   box-shadow: inset 0 0 0 1.5px var(--plum-3);
 }
+.bubble[hidden] {
+  display: none;
+}
 .bubble.interrupted {
   opacity: 0.7;
 }
@@ -1426,12 +1431,12 @@ body.is-live {
   content: " …";
 }
 
+/* A row of the live grid under the top bar: it pushes the stage down (the orb
+   shrinks to fit) instead of floating over the title, timer or orb. */
 .toast {
-  position: fixed;
-  left: 50%;
-  top: var(--s3);
-  transform: translateX(-50%);
-  z-index: 10;
+  grid-area: toast;
+  justify-self: center;
+  margin: 0 var(--gutter) var(--s2);
   width: min(560px, calc(100% - 2 * var(--gutter)));
   display: flex;
   align-items: center;
@@ -1925,7 +1930,7 @@ body.is-live {
 .orb-live {
   border-radius: 50%;
 }
-.orb-live:focus-visible .live-orb {
+:root[data-tabbing] .orb-live:focus-visible .live-orb {
   border-radius: 50%;
   outline: 3px solid var(--rose);
   outline-offset: -14%;
@@ -1991,8 +1996,8 @@ body.is-live {
 }
 .live.no-transcript {
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(0, 1fr) auto;
-  grid-template-areas: "bar" "stage" "controls";
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-areas: "bar" "toast" "stage" "controls";
 }
 .live.no-transcript .chat {
   display: none;
@@ -2021,4 +2026,60 @@ body.is-live {
 [dir="rtl"] svg[data-icon="arrow"],
 [dir="rtl"] svg[data-icon="back"] {
   transform: scaleX(-1);
+}
+
+/* ───────────── Live: fit the stage into its row ─────────────
+   On wide screens, and whenever the transcript is hidden, the stage sits in a
+   fixed-height row. The orb then takes only the height left after the state
+   line and the task card, so the card never slides under the Mute/End buttons. */
+.live {
+  --orb-max: clamp(140px, 25vh, 250px);
+}
+.live.no-transcript {
+  --orb-max: clamp(220px, 46vh, 460px);
+}
+@media (min-width: 64rem) {
+  .live:not(.no-transcript) {
+    --orb-max: clamp(230px, 42vh, 410px);
+  }
+  .live .stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: safe center;
+    overflow-y: auto;
+  }
+  .live .stage > .orb-live {
+    flex: 1 1 0;
+    width: min(100%, var(--orb-max));
+    min-height: 120px;
+    max-height: var(--orb-max);
+    container-type: size;
+    place-items: center;
+    border-radius: 0;
+  }
+  .live .stage > .orb-live .live-orb {
+    width: min(100cqw, 100cqh);
+    height: min(100cqw, 100cqh);
+  }
+}
+.live.no-transcript .stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  overflow-y: auto;
+}
+.live.no-transcript .stage > .orb-live {
+  flex: 1 1 0;
+  width: min(100%, var(--orb-max));
+  min-height: 120px;
+  max-height: var(--orb-max);
+  container-type: size;
+  place-items: center;
+  border-radius: 0;
+}
+.live.no-transcript .stage > .orb-live .live-orb {
+  width: min(100cqw, 100cqh);
+  height: min(100cqw, 100cqh);
 }

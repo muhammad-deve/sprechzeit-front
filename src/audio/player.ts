@@ -52,13 +52,17 @@ export class PcmPlayer {
     return false;
   }
 
-  push(turn: number, pcm: ArrayBuffer, byteOffset = 0): void {
-    if (this.dropped.has(turn)) return;
+  /**
+   * Queues a chunk and returns when it will play, on the audio clock
+   * (audioContext().currentTime), or null if it was not queued.
+   */
+  push(turn: number, pcm: ArrayBuffer, byteOffset = 0): { start: number; end: number } | null {
+    if (this.dropped.has(turn)) return null;
     const c = audioContext();
     // The frame header is 9 bytes, so copy to get 2-byte alignment.
     const body = pcm.slice(byteOffset, byteOffset + ((pcm.byteLength - byteOffset) & ~1));
     const samples = new Int16Array(body);
-    if (samples.length === 0) return;
+    if (samples.length === 0) return null;
     const buf = c.createBuffer(1, samples.length, RATE);
     const ch = buf.getChannelData(0);
     for (let i = 0; i < samples.length; i++) ch[i] = samples[i] / 32768;
@@ -83,6 +87,7 @@ export class PcmPlayer {
       s.sources.delete(src);
       this.maybeEnd(s);
     };
+    return { start: startAt, end: this.nextTime };
   }
 
   /** The server sent all audio for this turn. */

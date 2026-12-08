@@ -1,3 +1,4 @@
+import { Captions } from "../audio/captions";
 import { PcmPlayer } from "../audio/player";
 import { Connection, type PartnerState } from "../connection";
 import { announce, clear, h, icon, mmss } from "../dom";
@@ -169,6 +170,7 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
 
   function interrupt(source: string) {
     const turns = player.stopAll();
+    captions.stopAll();
     turns.forEach(markInterrupted);
     conn.sendJSON({ type: "barge_in" });
     debug("barge-in", { source, turns });
@@ -233,8 +235,21 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
     keepScrolled(stick);
   }
 
+  // The partner's words appear as they are spoken (see Captions), so the
+  // bubble is created when the text arrives but stays hidden until then.
+  const captions = new Captions({
+    onText: (turn, text) => {
+      const pb = partnerBubbles.get(turn);
+      if (!pb) return;
+      const stick = nearBottom();
+      pb.el.hidden = false;
+      pb.el.textContent = text;
+      keepScrolled(stick);
+    },
+    onSentence: (_turn, text) => announce(sr, text),
+  });
+
   function onPartnerText(turn: number, text: string) {
-    const stick = nearBottom();
     let pb = partnerBubbles.get(turn);
     if (!pb) {
       if (userBubble?.textContent) {
@@ -243,15 +258,14 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
         userBubble = null;
       }
       pb = { el: addBubble("partner"), content: "" };
+      pb.el.hidden = true;
       partnerBubbles.set(turn, pb);
       lines.push({ role: "partner", text: "", at: elapsed() });
     }
     pb.content = pb.content ? `${pb.content} ${text}` : text;
-    pb.el.textContent = pb.content;
     const last = [...lines].reverse().find((x) => x.role === "partner");
     if (last) last.text = pb.content;
-    announce(sr, text);
-    keepScrolled(stick);
+    captions.text(turn, text);
   }
 
   function markInterrupted(turn: number) {
@@ -398,15 +412,17 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
       debug("partner-text", { turn, text });
     },
     onAudio: (turn, data) => {
-      player.push(turn, data, 9);
+      captions.audio(turn, player.push(turn, data, 9));
       if (state !== "speaking") setState("speaking");
     },
     onAudioEnd: (turn) => {
       player.end(turn);
+      captions.end(turn);
       debug("audio-end-server", { turn });
     },
     onBargeIn: (turn) => {
       player.drop(turn);
+      captions.stop(turn);
       markInterrupted(turn);
       setState("listening");
       debug("barge-in", { source: "server", turn, turns: [turn] });
@@ -456,6 +472,7 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
     if (ended) return;
     ended = true;
     player.stopAll();
+    captions.stopAll();
     mic.handlers = {};
     mic.stop();
     window.clearInterval(clockTimer);
@@ -499,6 +516,7 @@ export function renderLive(root: HTMLElement, ctx: AppCtx, onDone: (reportId: st
     document.removeEventListener("keydown", onKey);
     window.removeEventListener("beforeunload", onBeforeUnload);
     player.stopAll();
+    captions.stopAll();
     mic.handlers = {};
     mic.stop();
     wakeLock?.release().catch(() => undefined);
